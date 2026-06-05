@@ -7,12 +7,12 @@ export default function ProductSection() {
       <div className="container-page">
         <div className="max-w-3xl">
           <p className="section-kicker">Menu utama</p>
-          <h2 className="section-title">Duo Favorit Jabutta</h2>
+          <h2 className="section-title">Trio Andalan Jabutta</h2>
           <p className="section-copy">
-            Dua rasa yang jadi alasan orang kembali: sop hangat khas Medan dan camilan renyah dari Siantar.
+            Rasa autentik yang jadi alasan orang kembali: sop hangat, bihun goreng gurih, dan camilan renyah.
           </p>
         </div>
-        <div className="mt-10 grid gap-6 lg:grid-cols-2">
+        <div className="mt-10 grid gap-6 lg:grid-cols-3">
           {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}

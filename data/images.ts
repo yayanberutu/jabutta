@@ -45,6 +45,15 @@ export const productImages = {
     objectPosition: "center",
     aspectClass: "aspect-[3/4]",
   },
+  bihunGorengAyam: {
+    id: "bihun-goreng-ayam",
+    src: "/images/bihun-goreng-ayam.jpg",
+    alt: "Bihun Goreng Ayam Kedai Jabutta yang gurih dan lezat",
+    width: 1080,
+    height: 1080,
+    objectPosition: "center",
+    aspectClass: "aspect-square",
+  },
 } satisfies Record<string, ImageAsset>;
 
 export const openGraphImage = productImages.rotiKetawaDisplay;
